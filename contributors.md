@@ -20,6 +20,7 @@ January Phase Contributors
 | Sanvi Sanjeev Chavan | sanvichavan115-png | Universal AI University |
 | Paritosh Kushwaha | kparitosh07 | Ajay Kumar Garg Engineering College Ghaziabad |
 | Lakshana Devi M. | lakshanadevi70 | St. Joseph's Institute of Technology|
+|Pranjali Mishra | pranjali-mishraa | Ajay Kumar Garg Engineering College Ghaziabad |
 | Orlando Ezequiel Salazar Cruz | Ezequie1Sc | Instituto Tecnológico Superior de Calkiní, Campeche (ITESCAM), Mexico |
 | Patel Khushi | 25cs065-ux | CHARUSAT |
 | Bandaru Murali  | murali-bandaru  | Parul University, Vadodara |
