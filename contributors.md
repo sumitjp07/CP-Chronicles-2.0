@@ -19,6 +19,7 @@ January Phase Contributors
 | Sanvi Sanjeev Chavan | sanvichavan115-png | Universal AI University |
 | Paritosh Kushwaha | kparitosh07 | Ajay Kumar Garg Engineering College Ghaziabad |
 | Lakshana Devi M. | lakshanadevi70 | St. Joseph's Institute of Technology|
+| Bandaru Murali  | murali-bandaru  | Parul University, Vadodara |
 | Keerthanadevi Baskaran | KeerthanadeviBaskaran | St. Joseph's Institute of Technology |
 | Khush Danani | khushdanani | IIIT Allahabad |
 | Rituraj | Rituraj-Mishra01 | Bhagwan Parshuram Institute of Technology |
