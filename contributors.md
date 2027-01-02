@@ -132,6 +132,7 @@ December Phase Contributors
 | Dishan Mohil | DishanMohil |IIIT Allahabad |
 | Neer Patel | neerpatel2255 | VIT Chennai |
 | Sameer | s4meer-dev | KLH University |
+|Lakshana Devi M | lakshanadevi70 | St. Joseph's Institute of Technology
 | Subham Kundu | SK-boolean | TMSL |
 | Pravin G | PRAVIN-952006 | SSN College of Engineering, Chennai |
 
