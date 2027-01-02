@@ -7,6 +7,7 @@ January Phase Contributors
 
 | Name | GitHub ID | College Name |
 | :--- | :--- | :--- |
+| Soumallaya Mukherjee | smukherjee-07 | VIT Bhopal University |
 | Nali Pravallika | nalipravallika652-byte | Anil Neerukonda Institute of Technology and Sciences |
 | Sameer Pinjari | samalpha4 | IIIT Allahabad |
 | Krish| KRISHH-33| IIIT Allahbad |
@@ -20,7 +21,27 @@ January Phase Contributors
 | Paritosh Kushwaha | kparitosh07 | Ajay Kumar Garg Engineering College Ghaziabad |
 | Lakshana Devi M. | lakshanadevi70 | St. Joseph's Institute of Technology|
 |Pranjali Mishra | pranjali-mishraa | Ajay Kumar Garg Engineering College Ghaziabad |
+| Orlando Ezequiel Salazar Cruz | Ezequie1Sc | Instituto Tecnológico Superior de Calkiní, Campeche (ITESCAM), Mexico |
+| Patel Khushi | 25cs065-ux | CHARUSAT |
+| Bandaru Murali  | murali-bandaru  | Parul University, Vadodara |
+| Keerthanadevi Baskaran | KeerthanadeviBaskaran | St. Joseph's Institute of Technology |
+| Khush Danani | khushdanani | IIIT Allahabad |
+| Rituraj | Rituraj-Mishra01 | Bhagwan Parshuram Institute of Technology |
+| Shobhit Aditya | shobhitaditya1-hash | IIIT Allahabad |
+| Gautam Kumar Maurya | gkm563 | United Institute of Technology, Prayagraj |
+| Lahari | Lahari-kotyan | Sahyadri College of Engineering & Management |
+| Jay katariya | winbycode-git | IIIT Allahabad |
+| Soumil Sawant | Soumils31 | IIIT Allahabad |
+| Neer Patel | neerpatel2255 | VIT Chennai |
+| Siddhesh Gawade | SiddheshCodes4554 | Ajeenkya DY Patil University |
+| Arnav Sharma | arnav3367103-jpg | IIIT Allahabad |
+| Aritra Maji | aristra-byte | IIIT Allahabad |
+| Siddharth kumar jha | YONKO-SID | Dr Akhilesh Das Gupta College of Professional Studies |
+| Arpit Kumar Ranjan | Arpit3005 | National Institute of Technology Andhra Pradesh |
+| Raghul Jaganathan | raghul-2403 | R.M.K. College of Engineering and Technology |
+| Karan Nayal | kiyansh13karan | Graphic Era Hill University |
 <!-- ADD ABOVE THIS -->
+| Abhinav Nair | Ohyesabhi28 | Amrita Vishwa Vidyapeetham |
 <!-- example | Your Name | your-github-username | Your College Name | -->
 
 --------------------------------------------------------------------------------------------------------------
@@ -109,11 +130,16 @@ December Phase Contributors
 | Sameer Pinjari | samalpha4 | IIIT Allahabad |
 | Raghul Jaganathan | raghul-2403 | R.M.K. College of Engineering and Technology |
 | Riddhi Lahoti | riddhilahoti-12 | KLH University , Hyderabad |
+| Abhay Shanker Manas | Abhay-3287 | Chandigarh University  |
 | Samruddhi Bhingardeve | bhingardevesamruddhi-svg | IIITDM Jabalpur |
 | Shreya Rishishwar | shreyagitctrl | IIIT Allahabad |
 | Dishan Mohil | DishanMohil |IIIT Allahabad |
 | Neer Patel | neerpatel2255 | VIT Chennai |
 | Sameer | s4meer-dev | KLH University |
+|Lakshana Devi M | lakshanadevi70 | St. Joseph's Institute of Technology
+| Subham Kundu | SK-boolean | TMSL |
+| Pravin G | PRAVIN-952006 | SSN College of Engineering, Chennai |
+
 
 
 <!-- ADD ABOVE THIS -->
